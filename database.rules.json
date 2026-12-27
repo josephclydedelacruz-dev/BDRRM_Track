@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "bdrrm": {
+      ".read": true,
+      ".write": "newData.hasChild('updatedAt')"
+    }
+  }
+}

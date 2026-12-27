@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BDRRM Tracking System · Performance</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="perf">
+  <div id="frame"></div>
+  <main>
+    <div class="cards" id="cards"></div>
+    <div class="two" id="leaders">
+    <section class="panel"><div class="panelhead"><h2>Top 10 barangays</h2><button type="button" class="minimize" aria-expanded="true">Minimize ▲</button></div><div id="top"></div></section>
+    <section class="panel"><div class="panelhead"><h2>Lowest 10 barangays</h2><button type="button" class="minimize" aria-expanded="true">Minimize ▲</button></div><div id="bottom"></div></section>
+    </div>
+    <section class="panel" data-zoom="trend"><div class="panelhead"><h2 id="trendTitle">Performance tracking</h2></div><div id="trend"></div></section>
+    <section class="panel" data-zoom="ranking"><div class="panelhead"><h2>Rankings and compliance</h2><span id="count" class="hint"></span><select id="status" aria-label="Filter by status"><option value="All">All statuses</option><option>High</option><option>Satisfactory</option><option>Needs Attention</option><option>Complete</option><option>Late submissions</option><option>Missing reports</option></select><button id="export">Export CSV</button></div><div class="scroll zoomarea"><div class="tablezoom" id="ranking"></div></div><p class="hint" id="rule"></p></section>
+    <section class="panel" data-zoom="missing"><div class="panelhead"><h2>Missing reports</h2><span id="missingCount" class="hint"></span><button id="exportMissing">Export CSV</button></div><div class="scroll zoomarea"><div class="tablezoom" id="missing"></div></div></section>
+    <section class="panel"><div class="panelhead"><h2>Report submissions</h2></div><button id="tplReports">Reports list (CSV)</button><p class="hint">Enter submissions on the Reports tab of the Excel template, or fill in this list, then use Import Excel.</p></section>
+  </main>
+  <script src="js/barangays.js"></script>
+  <script src="js/official.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/import.js"></script>
+  <script src="js/backup.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/perfcharts.js"></script>
+  <script src="js/performance.js"></script>
+  <script src="js/firebase.js"></script>
+</body>
+</html>

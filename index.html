@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BDRRM Tracking System · Home</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="frame"></div>
+  <main>
+    <div class="cards" id="cards"></div>
+    <div class="home">
+      <section class="panel"><h2>PPA: programs, projects and activities</h2><div class="scroll" id="ppa"></div></section>
+      <section class="panel"><h2>70% and 30% funds</h2><div id="pools"></div></section>
+      <section class="panel"><h2>Utilized by thematic area</h2><div id="themes"></div></section>
+      <section class="panel"><h2>Total DRRM funds</h2><div id="total"></div></section>
+    </div>
+    <div class="homelow">
+      <section class="panel"><div class="panelhead"><h2>Appropriated and utilized per barangay</h2><select id="order" aria-label="Sort barangays"><option value="az">A to Z</option><option value="used">Most utilized</option><option value="rate">Highest utilization rate</option></select></div><p class="hint" id="chartNote"></p><div id="perBrgy"></div></section>
+      <section class="panel"><h2>Barangays by appropriation</h2><div id="donut"></div></section>
+    </div>
+  </main>
+  <script src="js/barangays.js"></script>
+  <script src="js/official.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/import.js"></script>
+  <script src="js/backup.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/home.js"></script>
+  <script src="js/firebase.js"></script>
+</body>
+</html>

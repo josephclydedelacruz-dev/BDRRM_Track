@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BDRRM Tracking System · Financial</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="frame"></div>
+  <main>
+    <div class="dash">
+      <section class="panel d-total" id="total"></section>
+      <section class="panel d-time"><div class="panelhead"><h2>Utilization over time</h2><span class="hint">Running totals. Click a quarter to view it.</span></div><div id="overTime"></div></section>
+      <section class="panel d-param">
+        <div class="tabs" id="paramTabs" role="group" aria-label="Compare by"></div>
+        <h2>Utilization by parameters</h2><p class="hint" id="paramHint"></p>
+        <div class="hbars" id="byParam"></div>
+        <div class="key"><span><i class="used"></i>Utilized</span><span><i class="plan"></i>Appropriation</span></div>
+      </section>
+      <section class="panel d-level"><div class="panelhead"><h2>Barangays by utilization level</h2></div><div id="byLevel"></div></section>
+      <section class="panel d-fund"><div class="panelhead"><h2>Utilization by fund</h2></div><div class="hbars" id="byFund"></div>
+        <div class="key"><span><i class="used"></i>Utilized</span><span><i class="plan"></i>Appropriation</span></div></section>
+    </div>
+    <section class="panel"><div class="panelhead"><h2>Q1 to Q4 side by side</h2></div><div class="scroll" id="quarterTable"></div></section>
+    <section class="panel" id="yearPanel"><div class="panelhead"><h2>Utilization rate: year on year</h2></div><div id="byYear"></div></section>
+    <section class="panel"><div class="panelhead"><h2>Thematic area breakdown</h2><button id="exportArea">Export CSV</button></div><div class="scroll" id="areaTable"></div></section>
+    <section class="panel"><div class="panelhead"><h2>Barangay comparison</h2><button id="exportBrgy">Export CSV</button></div><div class="scroll" id="brgyTable"></div></section>
+  </main>
+  <script src="js/barangays.js"></script>
+  <script src="js/official.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/import.js"></script>
+  <script src="js/backup.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/financial.js"></script>
+  <script src="js/firebase.js"></script>
+</body>
+</html>
